@@ -1,5 +1,6 @@
-!!!!SEGMENT: Lhe2043-Ave_verum_corpus_natum.krn
+!!!!SEGMENT: Lhe2043-Ave_verum_corpus_natum--Quartus_liber_mottetorum.krn
 !!!id: Lhe2043
+!!!SMS: Quartus liber mottetorum
 !!!AGN: Motet
 !!!voices: 5
 !!!COM: Jean Lhéritier
@@ -13,7 +14,7 @@
 *k[]	*k[]	*k[]	*k[]	*k[]
 *M2/1	*M2/1	*M2/1	*M2/1	*M2/1
 *met(C|)	*met(C|)	*met(C|)	*met(C|)	*met(C|)
-!!section: Prima pars: Ave verum corpus natum
+!!section: Prima pars: Ave verum corpus natum (Quartus liber mottetorum)
 =1	=1	=1	=1	=1
 !	!	!	!	!LO:TX:a:t=Canon at the lower 11th (S→T II, 1 breve)
 0r	0r	0A	0r	0r
