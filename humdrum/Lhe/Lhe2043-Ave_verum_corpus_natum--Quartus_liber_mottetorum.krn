@@ -4,7 +4,7 @@
 !!!AGN: Motet
 !!!voices: 5
 !!!COM: Jean Lhéritier
-!!!OTL: Ave verum corpus natum
+!!!OTL: Ave verum corpus natum (Quartus liber mottetorum)
 **kern	**kern	**kern	**kern	**kern
 *part5	*part4	*part3	*part2	*part1
 *staff5	*staff4	*staff3	*staff2	*staff1
@@ -14,7 +14,7 @@
 *k[]	*k[]	*k[]	*k[]	*k[]
 *M2/1	*M2/1	*M2/1	*M2/1	*M2/1
 *met(C|)	*met(C|)	*met(C|)	*met(C|)	*met(C|)
-!!section: Prima pars: Ave verum corpus natum (Quartus liber mottetorum)
+!!section: Prima pars: Ave verum corpus natum
 =1	=1	=1	=1	=1
 !	!	!	!	!LO:TX:a:t=Canon at the lower 11th (S→T II, 1 breve)
 0r	0r	0A	0r	0r
