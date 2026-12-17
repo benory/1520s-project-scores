@@ -1,9 +1,9 @@
-!!!!SEGMENT: Fva2003-Dilectus_Deus_et_hominibus.krn
+!!!!SEGMENT: Fva2003-Dilectus_Deo_et_hominibus.krn
 !!!id: Fva2003
 !!!AGN: Motet
 !!!voices: 4
 !!!COM: Antoine de Févin
-!!!OTL: Dilectus Deus et hominibus
+!!!OTL: Dilectus Deo et hominibus
 **kern	**kern	**kern	**kern
 *part4	*part3	*part2	*part1
 *staff4	*staff3	*staff2	*staff1
@@ -13,7 +13,7 @@
 *k[]	*k[]	*k[]	*k[]
 *M2/1	*M2/1	*M2/1	*M2/1
 *met(C|)	*met(C|)	*met(C|)	*met(C|)
-!!Section: Prima pars: Dilectus Deus et hominibus
+!!Section: Prima pars: Dilectus Deo et hominibus
 =1	=1	=1	=1
 0G	0G	0r	0r
 =2	=2	=2	=2
