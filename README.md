@@ -99,7 +99,13 @@ Individual works by composers are archived independently. Each of their reposito
     <td><a href="https://github.com/benory/1520s-project-scores/tree/main/humdrum/Fva">Fva</a></td>
     <td>Antoine de Févin</td>
     <td><i>fl.</i> 1507–12</td>
-    <td><a href="https://1520s-project.org/browse/?q=fevin">Works by Févin on The 1520s Project</a></td>
+    <td><a href="https://1520s-project.org/browse/?q=F%C3%A9vin%2C%20Antoine%20de">Works by Antoine de Févin on The 1520s Project</a></td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/benory/1520s-project-scores/tree/main/humdrum/Fvr">Fvr</a></td>
+    <td>Robert de Févin</td>
+    <td><i>fl.</i> ca. 1500–ca. 1515</td>
+    <td><a href="https://1520s-project.org/browse/?q=F%C3%A9vin%2C%20Robert%20de">Works by Robert de Févin on The 1520s Project</a></td>
   </tr>
   <tr>
     <td><a href="https://github.com/benory/1520s-project-scores/tree/main/humdrum/Gom">Gom</a></td>
